@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="WCAG Accessibility Suite">
+    <test name="Accessibility Tests">
+        <classes>
+            <class name="com.wcag.automation.tests.AxeScanTest" />
+            <class name="com.wcag.automation.tests.KeyboardNavigationTest" />
+            <class name="com.wcag.automation.tests.ColorContrastTest" />
+            <class name="com.wcag.automation.tests.FocusManagementTest" />
+            <class name="com.wcag.automation.tests.FormValidationTest" />
+            <class name="com.wcag.automation.tests.ScreenReaderTest" />
+        </classes>
+    </test>
+</suite>

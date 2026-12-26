@@ -1,0 +1,9 @@
+
+=== PAGE: https://the-internet.herokuapp.com/login ===
+PASS | Skip To Content Link | focused correctly
+PASS | The Internet | focused correctly
+PASS | Username Input | focused correctly
+PASS | Password Input | focused correctly
+PASS | Login Button | focused correctly
+PASS | Elemental Selenium Link | focused correctly
+PASS | Sauce Labs Link | focused correctly

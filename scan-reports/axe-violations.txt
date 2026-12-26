@@ -1,0 +1,60 @@
+
+=== PAGE: https://the-internet.herokuapp.com/responsive ===
+Total violations found: 3
+==========================================
+Rule      : landmark-banner-is-top-level
+Impact    : moderate
+Description: Ensure the banner landmark is at top level
+------------------------------------------
+Rule      : page-has-heading-one
+Impact    : moderate
+Description: Ensure that the page, or at least one of its frames contains a level-one heading
+------------------------------------------
+Rule      : region
+Impact    : moderate
+Description: Ensure all page content is contained by landmarks
+------------------------------------------
+
+=== PAGE: https://the-internet.herokuapp.com/accessibility_issues ===
+Total violations found: 10
+==========================================
+Rule      : aria-roles
+Impact    : critical
+Description: Ensure all elements with a role attribute use a valid value
+------------------------------------------
+Rule      : button-name
+Impact    : critical
+Description: Ensure buttons have discernible text
+------------------------------------------
+Rule      : color-contrast
+Impact    : serious
+Description: Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+------------------------------------------
+Rule      : heading-order
+Impact    : moderate
+Description: Ensure the order of headings is semantically correct
+------------------------------------------
+Rule      : image-alt
+Impact    : critical
+Description: Ensure <img> elements have alternative text or a role of none or presentation
+------------------------------------------
+Rule      : label
+Impact    : critical
+Description: Ensure every form element has a label
+------------------------------------------
+Rule      : link-name
+Impact    : serious
+Description: Ensure links have discernible text
+------------------------------------------
+Rule      : page-has-heading-one
+Impact    : moderate
+Description: Ensure that the page, or at least one of its frames contains a level-one heading
+------------------------------------------
+Rule      : region
+Impact    : moderate
+Description: Ensure all page content is contained by landmarks
+------------------------------------------
+Rule      : select-name
+Impact    : critical
+Description: Ensure select element has an accessible name
+------------------------------------------

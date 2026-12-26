@@ -1,0 +1,14 @@
+
+=== PAGE: https://the-internet.herokuapp.com/responsive ===
+Total violations found: 0
+============================================
+No violation found
+
+=== PAGE: https://the-internet.herokuapp.com/accessibility_issues ===
+Total violations found: 1
+============================================
+Rule       : color-contrast
+Impact     : serious
+Description: Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+   Element   <p id="faint-text" style="color: #cccccc;">This text is hard to read.</p>
+----------------------------------------------------
