@@ -6,6 +6,7 @@ import org.openqa.selenium.WebElement;
 
 public class ScreenReaderPageObjects {
     WebDriver driver;
+    WebElement language;
     WebElement link_TheInternet;
     WebElement heading_AccessibilityIssues;
     WebElement link_ShowTheFixedPage;
@@ -20,7 +21,7 @@ public class ScreenReaderPageObjects {
 
     public ScreenReaderPageObjects(WebDriver driver) {
         this.driver = driver;
-
+        this.language = driver.findElement(By.tagName("html"));
         this.link_TheInternet = driver.findElement(By.cssSelector("body > a.home-link"));
         this.heading_AccessibilityIssues = driver.findElement(By.cssSelector("#content > div > h3"));
         this.link_ShowTheFixedPage = driver.findElement(By.cssSelector("#mode > a"));
@@ -32,6 +33,10 @@ public class ScreenReaderPageObjects {
         this.button_ADivActingAsAButton = driver.findElement(By.cssSelector("#bad-role"));
         this.link_ElementSelenium = driver.findElement(By.cssSelector("#page-footer > div > div > a:nth-child(1)"));
         this.link_SauceLabs = driver.findElement(By.cssSelector("#page-footer > div > div > a:nth-child(2)"));
+    }
+
+    public String getDomAttributeLanguage() {
+        return language.getDomAttribute("lang");
     }
 
     public String verifyLinkText_TheInternet() {

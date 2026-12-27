@@ -22,3 +22,27 @@ PASS | Icon Home Button | Focused correctly
 PASS | A div acting as a button | Focused correctly
 PASS | Elemental Selenium Link | Focused correctly
 PASS | Sauce Labs Link | Focused correctly
+
+=== PAGE: https://the-internet.herokuapp.com/accessibility_issues ===
+PASS | Skip to content Link | Focused correctly
+PASS | Show the fixed page Link | Focused correctly
+PASS | Search Input Field | Focused correctly
+PASS | Size Select Drop Down | Focused correctly
+PASS | Icon Button | Focused correctly
+PASS | Icon Home Button | Focused correctly
+PASS | A div acting as a button | Focused correctly
+PASS | Elemental Selenium Link | Focused correctly
+PASS | Sauce Labs Link | Focused correctly
+PASS | Reverse to Elemental Selenium Link | Focused correctly
+
+=== PAGE: https://the-internet.herokuapp.com/accessibility_issues ===
+PASS | Skip to content Link | Focused correctly
+PASS | The Internet Link | Focused correctly
+PASS | Show the fixed page Link | Focused correctly
+PASS | Search Input Field | Focused correctly
+PASS | Size Select Drop Down | Focused correctly
+PASS | Icon Button | Focused correctly
+PASS | Icon Home Button | Focused correctly
+PASS | A div acting as a button | Focused correctly
+PASS | Elemental Selenium Link | Focused correctly
+PASS | Sauce Labs Link | Focused correctly

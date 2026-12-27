@@ -22,3 +22,19 @@ VIOLATION | Icon Link | aria-label | MISSING
 PASS | Div Button | role | buton
 PASS | Elemental Selenium | text | Elemental Selenium
 PASS | Sauce Labs | text | Sauce Labs
+
+=== PAGE: https://the-internet.herokuapp.com/accessibility_issues ===
+VIOLATION | The Internet Link | text | MISSING
+PASS | Page Heading h3 | text | Accessibility Issues
+PASS | Show Fixed Page Link | text | Show the fixed page
+VIOLATION | Profile Image | alt | MISSING
+VIOLATION | Search Input | aria-label | MISSING
+VIOLATION | Size Select Dropdown | aria-label | MISSING
+VIOLATION | Icon Button | aria-label | MISSING
+VIOLATION | Icon Link | aria-label | MISSING
+PASS | Div Button | role | buton
+PASS | Elemental Selenium | text | Elemental Selenium
+PASS | Sauce Labs | text | Sauce Labs
+
+=== PAGE: https://the-internet.herokuapp.com/accessibility_issues ===
+PASS | Application Language | tagName | en

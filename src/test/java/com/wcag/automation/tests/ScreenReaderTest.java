@@ -30,6 +30,14 @@ public class ScreenReaderTest extends BaseTest {
         checkElement("Sauce Labs", "text", p.verifyLinkText_SauceLabs());
     }
 
+    @Test
+    public void verifyApplicationLanguage() {
+        driver.get("https://the-internet.herokuapp.com/accessibility_issues");
+        ScreenReaderPageObjects srp = new ScreenReaderPageObjects(driver);
+        writeHeader(driver.getCurrentUrl());
+        checkElement("Application Language", "tagName", srp.getDomAttributeLanguage());
+    }
+
     private void writeHeader(String url) {
         try (FileWriter writer = new FileWriter(REPORT, true)) {
             writer.write("\n=== PAGE: " + url + " ===\n");
